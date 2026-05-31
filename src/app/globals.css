@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* ===== Base Styles ===== */
+* {
+  border-color: oklch(0.922 0 0);
+  outline-color: oklch(0.708 0 0 / 0.5);
+}
+
+body {
+  background-color: #ffffff;
+  color: #0a0a0a;
+}
+
+/* ===== Leaflet custom tooltip ===== */
+.custom-tooltip {
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  font-family: system-ui, -apple-system, sans-serif !important;
+}
+
+.custom-tooltip::before {
+  border-top-color: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* ===== Leaflet map container ===== */
+.leaflet-container {
+  font-family: system-ui, -apple-system, sans-serif !important;
+  z-index: 1;
+}
+
+/* ===== Scrollbar styling for chat and panels ===== */
+.overflow-y-auto::-webkit-scrollbar {
+  width: 6px;
+}
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
